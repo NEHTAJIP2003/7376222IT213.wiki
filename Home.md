@@ -14,7 +14,23 @@ Welcome to the 7376222IT213 wiki
 
 ![Screenshot 2023-12-10 142358](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/a84c898b-96c2-4a6a-8e15-4ae9aba43150)
 
+Angular:
 
+![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/c9c0874f-c974-40b0-944c-fd0b981ebf4f)
+
+![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/86985ad4-7ca0-4626-9cd2-c13124befea7)
+
+![Screenshot 2023-12-10 151732](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/8c93026c-38f8-4615-b46d-d09738aa6c5e)
+
+### assignment 
+
+code:
+
+![Screenshot 2023-12-11 100651](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/1da49cb1-065f-49f0-8811-6289952ae5a5)
+
+output:
+
+![Screenshot 2023-12-11 100439](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/cb33553e-14be-420c-ac15-fd22eb8c0cc1)
 
 ### day 2
 
