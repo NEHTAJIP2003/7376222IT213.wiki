@@ -26,6 +26,22 @@ Welcome to the 7376222IT213 wiki
 
 ### Express:
 
+## express install 
+
+![Screenshot 2023-12-10 163337](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/944ec634-837e-496e-b278-2a669c05ef4c)
+
+## express version
+
+![Screenshot 2023-12-10 160847](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/a1e3d331-686b-48cd-bc08-432792eba8e6)
+
+
+## express index.js code :
+
+![Screenshot 2023-12-10 155740](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/67ae8fda-0efb-4443-93b4-343a78bdbdbf)
+
+## output:
+
+![Screenshot 2023-12-10 160905](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/5a7be327-8c4a-4842-a40c-5eb878d30461)
 
 
 ### assignment 
