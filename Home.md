@@ -48,7 +48,13 @@ output:
 
 ![Screenshot 2023-12-11 102648](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/932345df-b7c9-4048-a20f-dbcc570406fa)
 
+![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/81e24db9-e09b-4408-81b8-d0900f012a13)
 
+![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/d517f127-8070-49eb-957a-86a08ff43a02)
+
+### postman download :
+
+![Screenshot 2023-12-11 115953](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/b21757af-8c23-472f-8d45-cca0ed37a7b5)
 
 
 
