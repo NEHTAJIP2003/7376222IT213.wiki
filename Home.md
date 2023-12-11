@@ -14,13 +14,19 @@ Welcome to the 7376222IT213 wiki
 
 ![Screenshot 2023-12-10 142358](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/a84c898b-96c2-4a6a-8e15-4ae9aba43150)
 
-Angular:
+### Angular:
 
 ![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/c9c0874f-c974-40b0-944c-fd0b981ebf4f)
 
 ![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/86985ad4-7ca0-4626-9cd2-c13124befea7)
 
+![image](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/8196be64-4aa5-49fe-9cc8-a741bbaae207)
+
 ![Screenshot 2023-12-10 151732](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/8c93026c-38f8-4615-b46d-d09738aa6c5e)
+
+### Express:
+
+
 
 ### assignment 
 
@@ -34,11 +40,14 @@ output:
 
 ### day 2
 
-mongoDB
+### mongoDB
 
 1.I have installed mongoDB conpass localhost:27017
 
 ![Screenshot 2023-12-11 092935](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/cd2ac7e0-3a80-4565-9d08-5dc20a1413c1)
+
+![Screenshot 2023-12-11 102648](https://github.com/NEHTAJIP2003/7376222IT213/assets/153416161/932345df-b7c9-4048-a20f-dbcc570406fa)
+
 
 
 
